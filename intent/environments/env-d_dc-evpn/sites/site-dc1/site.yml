@@ -1,0 +1,5 @@
+site_id: site-dc1
+parent_env: env-d_dc-evpn
+location:
+  city: Example DC
+  country: US

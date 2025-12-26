@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "site.schema.json",
+  "title": "Site",
+  "type": "object",
+  "required": ["site_id", "parent_env"],
+  "properties": {
+    "site_id": {"type": "string"},
+    "parent_env": {"type": "string"},
+    "location": {"type": "object", "properties": {"city": {"type": "string"}, "country": {"type": "string"}}},
+    "devices": {"type": "array"},
+    "segments": {"type": "array"},
+    "vrfs": {"type": "array"},
+    "links": {"type": "array"}
+  }
+}

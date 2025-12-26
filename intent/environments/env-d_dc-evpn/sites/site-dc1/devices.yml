@@ -1,0 +1,17 @@
+devices:
+  - device_id: dc1-leaf1
+    hostname: dc1-leaf1
+    os: nxos
+    role_ref: dc-leaf
+    mgmt: { ip: 10.0.10.11, vrf: management }
+    platform_ext:
+      nxos:
+        features: [bgp, ospf, nv overlay]
+  - device_id: dc1-sp1
+    hostname: dc1-sp1
+    os: nxos
+    role_ref: dc-spine
+    mgmt: { ip: 10.0.10.21, vrf: management }
+    platform_ext:
+      nxos:
+        features: [bgp, nv overlay]

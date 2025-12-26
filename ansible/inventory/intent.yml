@@ -1,0 +1,36 @@
+all:
+  children:
+    env_env-b_branch-wan:
+      children:
+        site_site-br01:
+          hosts:
+            br1-r1: {}
+            br1-r2: {}
+          children: {}
+      hosts: {}
+    role_branch-edge:
+      hosts:
+        br1-r1: {}
+        br1-r2: {}
+    os_iosxe:
+      hosts:
+        br1-r1: {}
+        br1-r2: {}
+    env_env-d_dc-evpn:
+      children:
+        site_site-dc1:
+          hosts:
+            dc1-leaf1: {}
+            dc1-sp1: {}
+          children: {}
+      hosts: {}
+    role_dc-leaf:
+      hosts:
+        dc1-leaf1: {}
+    os_nxos:
+      hosts:
+        dc1-leaf1: {}
+        dc1-sp1: {}
+    role_dc-spine:
+      hosts:
+        dc1-sp1: {}

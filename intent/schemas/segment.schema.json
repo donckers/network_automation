@@ -1,0 +1,16 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "segment.schema.json",
+  "title": "Segment",
+  "type": "object",
+  "required": ["segment_id", "vlan_id"],
+  "properties": {
+    "segment_id": {"type": "string"},
+    "vlan_id": {"type": "integer"},
+    "name": {"type": "string"},
+    "ip_gateway": {"type": "string"},
+    "dhcp_ref": {"type": "string"},
+    "acl_ref": {"type": "string"},
+    "vrf_ref": {"type": "string"}
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "environment.schema.json",
+  "title": "Environment",
+  "type": "object",
+  "required": ["env_id", "type"],
+  "properties": {
+    "env_id": {"type": "string"},
+    "name": {"type": "string"},
+    "type": {"enum": ["hq", "branch", "campus", "dc-evpn"]},
+    "services_ref": {"type": "array", "items": {"type": "string"}},
+    "policies_ref": {"type": "array", "items": {"type": "string"}}
+  }
+}

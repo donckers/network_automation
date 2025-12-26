@@ -1,0 +1,18 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "device.schema.json",
+  "title": "Device",
+  "type": "object",
+  "required": ["device_id", "os", "role_ref"],
+  "properties": {
+    "device_id": {"type": "string"},
+    "hostname": {"type": "string"},
+    "os": {"enum": ["iosxe", "nxos"]},
+    "platform": {"type": "string"},
+    "role_ref": {"type": "string"},
+    "mgmt": {"type": "object", "properties": {"ip": {"type": "string"}, "vrf": {"type": "string"}}},
+    "interfaces": {"type": "array"},
+    "vrf_memberships": {"type": "array"},
+    "platform_ext": {"type": "object"}
+  }
+}

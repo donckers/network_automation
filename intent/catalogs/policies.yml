@@ -1,0 +1,15 @@
+# Policy catalog
+policy_sets:
+  wan-default:
+    acls: []
+    ipsec_profiles:
+      - profile_id: psk-wan-default
+        ike:
+          version: v2
+          crypto: aes256-sha256
+        ipsec:
+          transform_set: aes256-sha256
+          mode: tunnel
+  dc-default:
+    acls: []
+    qos: []

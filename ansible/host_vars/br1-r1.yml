@@ -1,0 +1,6 @@
+ansible_host: 10.0.1.11
+device_id: br1-r1
+os: iosxe
+role: branch-edge
+env: env-b_branch-wan
+site: site-br01

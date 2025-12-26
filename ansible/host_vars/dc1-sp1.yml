@@ -1,0 +1,6 @@
+ansible_host: 10.0.10.21
+device_id: dc1-sp1
+os: nxos
+role: dc-spine
+env: env-d_dc-evpn
+site: site-dc1

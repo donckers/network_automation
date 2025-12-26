@@ -1,0 +1,8 @@
+# Platform capability maps
+platform_maps:
+  iosxe:
+    interface_name_examples: ["GigabitEthernet0/0", "Loopback0", "Tunnel10"]
+    supports: ["bgp", "ospf", "ipsec"]
+  nxos:
+    interface_name_examples: ["Ethernet1/1", "loopback1", "nve1"]
+    supports: ["bgp", "evpn", "vxlan", "ospf"]

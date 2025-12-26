@@ -1,0 +1,7 @@
+vrfs:
+  - vrf_id: tenant-blue
+    rd: "65010:50001"
+    rt_import: ["65010:50001"]
+    rt_export: ["65010:50001"]
+    afis: [ipv4, ipv6]
+    vni: 50001

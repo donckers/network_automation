@@ -1,0 +1,6 @@
+ansible_host: 10.0.10.11
+device_id: dc1-leaf1
+os: nxos
+role: dc-leaf
+env: env-d_dc-evpn
+site: site-dc1

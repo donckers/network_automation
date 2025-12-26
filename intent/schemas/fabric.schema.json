@@ -1,0 +1,13 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "fabric.schema.json",
+  "title": "Fabric",
+  "type": "object",
+  "properties": {
+    "fabric_id": {"type": "string"},
+    "roles": {"type": "object"},
+    "nve": {"type": "object"},
+    "vnis": {"type": "array"},
+    "evpn_bgp": {"type": "object"}
+  }
+}

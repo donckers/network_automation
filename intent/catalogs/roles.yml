@@ -1,0 +1,17 @@
+# Role catalog
+roles:
+  branch-edge:
+    description: Branch WAN edge router
+    groups: [os_iosxe, role_branch_edge]
+  campus-access:
+    description: Campus access switch
+    groups: [os_iosxe, role_campus_access]
+  dc-leaf:
+    description: Datacenter leaf switch
+    groups: [os_nxos, role_dc_leaf]
+  dc-spine:
+    description: Datacenter spine switch
+    groups: [os_nxos, role_dc_spine]
+  dc-border:
+    description: Datacenter border leaf
+    groups: [os_nxos, role_dc_border]

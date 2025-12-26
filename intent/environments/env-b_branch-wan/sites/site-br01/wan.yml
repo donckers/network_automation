@@ -1,0 +1,30 @@
+wan:
+  tunnels:
+    - tunnel_id: tnl-br01-10
+      type: ipsec
+      endpoints:
+        - device_ref: br1-r1
+          public_ip: 198.51.100.11
+          interface: GigabitEthernet0/0
+        - device_ref: br1-r2
+          public_ip: 198.51.100.12
+          interface: GigabitEthernet0/0
+      ike:
+        version: v2
+        crypto: aes256-sha256
+        psk_ref: psk-wan-default
+      ipsec:
+        transform_set: aes256-sha256
+        mode: tunnel
+      routing_over_tunnel:
+        bgp:
+          asn: 65001
+          neighbors:
+            - device_ref: br1-r1
+              peer_ip: 10.10.10.1
+              remote_as: 65001
+              vrf_ref: WAN
+            - device_ref: br1-r2
+              peer_ip: 10.10.10.2
+              remote_as: 65001
+              vrf_ref: WAN

@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "common.schema.json",
+  "title": "Common",
+  "type": "object",
+  "properties": {
+    "env_id": {"type": "string", "pattern": "^[a-z0-9-_.]+$"},
+    "site_id": {"type": "string", "pattern": "^[a-z0-9-_.]+$"},
+    "device_id": {"type": "string", "pattern": "^[a-z0-9-_.]+$"},
+    "ref": {"type": "string"}
+  }
+}

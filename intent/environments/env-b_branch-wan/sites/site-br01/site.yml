@@ -1,0 +1,5 @@
+site_id: site-br01
+parent_env: env-b_branch-wan
+location:
+  city: Exampleville
+  country: US

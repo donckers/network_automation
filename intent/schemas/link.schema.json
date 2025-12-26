@@ -1,0 +1,12 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "link.schema.json",
+  "title": "Link",
+  "type": "object",
+  "required": ["a", "b"],
+  "properties": {
+    "a": {"type": "object", "properties": {"device_ref": {"type": "string"}, "if_name": {"type": "string"}}},
+    "b": {"type": "object", "properties": {"device_ref": {"type": "string"}, "if_name": {"type": "string"}}},
+    "ip": {"type": "object"}
+  }
+}

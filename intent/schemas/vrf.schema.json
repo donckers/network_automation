@@ -1,0 +1,15 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "vrf.schema.json",
+  "title": "VRF",
+  "type": "object",
+  "required": ["vrf_id"],
+  "properties": {
+    "vrf_id": {"type": "string"},
+    "rd": {"type": "string"},
+    "rt_import": {"type": "array", "items": {"type": "string"}},
+    "rt_export": {"type": "array", "items": {"type": "string"}},
+    "afis": {"type": "array", "items": {"enum": ["ipv4", "ipv6"]}},
+    "vni": {"type": "integer"}
+  }
+}

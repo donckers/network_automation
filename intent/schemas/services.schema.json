@@ -1,0 +1,9 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "services.schema.json",
+  "title": "Services",
+  "type": "object",
+  "properties": {
+    "service_sets": {"type": "object"}
+  }
+}

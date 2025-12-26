@@ -1,0 +1,35 @@
+devices:
+  - device_id: br1-r1
+    hostname: br1-r1
+    os: iosxe
+    role_ref: branch-edge
+    mgmt: { ip: 10.0.1.11, vrf: MGMT }
+    interfaces:
+      - name: GigabitEthernet0/0
+        type: ethernetCsmacd
+        enabled: true
+        description: Internet uplink
+      - name: Tunnel10
+        type: tunnel
+        enabled: true
+        vrf_ref: WAN
+    platform_ext:
+      iosxe:
+        ip_routing: true
+  - device_id: br1-r2
+    hostname: br1-r2
+    os: iosxe
+    role_ref: branch-edge
+    mgmt: { ip: 10.0.1.12, vrf: MGMT }
+    interfaces:
+      - name: GigabitEthernet0/0
+        type: ethernetCsmacd
+        enabled: true
+        description: Internet uplink
+      - name: Tunnel10
+        type: tunnel
+        enabled: true
+        vrf_ref: WAN
+    platform_ext:
+      iosxe:
+        ip_routing: true

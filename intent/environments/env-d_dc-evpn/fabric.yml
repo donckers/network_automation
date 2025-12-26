@@ -1,0 +1,27 @@
+fabric:
+  fabric_id: dc1
+  roles:
+    spine: [dc1-sp1, dc1-sp2]
+    leaf: [dc1-leaf1, dc1-leaf2]
+    border: [dc1-br1]
+  nve:
+    source_interface: loopback1
+    ingress_replication: static
+  vnis:
+    - vni: 10010
+      type: l2
+      vlan_ref: vlan-10
+    - vni: 50001
+      type: l3
+      vrf_ref: tenant-blue
+  evpn_bgp:
+    asn: 65010
+    neighbors:
+      - device_ref: dc1-sp1
+        peer_ip: 10.255.0.1
+        remote_as: 65010
+        route_reflector: true
+      - device_ref: dc1-sp2
+        peer_ip: 10.255.0.2
+        remote_as: 65010
+        route_reflector: true
